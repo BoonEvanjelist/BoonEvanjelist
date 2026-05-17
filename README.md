@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋 I'm Boon
 
-<!--
-**BoonEvanjelist/BoonEvanjelist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc Data Science Student  
+💻 Learning Python, SQL, Web Development  
+📊 Interested in AI, Data Analytics & UI Design  
+🚀 Building projects and improving every day  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🛠 Skills
+- Python
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- R Programming
+
+---
+
+# 🚀 Projects Coming Soon
+- AI Study Assistant
+- Amazon Clone
+- Finance Tracker
+- AI Resume Analyzer
+- Data Visualization Dashboard
+
+---
+
+# 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=BoonEvanjelist&show_icons=true&theme=tokyonight)
+
+---
+
+# 🔥 Current Goal
+To become a strong developer and build real-world projects.
